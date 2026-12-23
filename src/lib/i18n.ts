@@ -18,7 +18,7 @@ export const translations = {
       pageTitle: "Sobre a Kronica", eyebrow: "Sobre o estúdio", title: "Kronica Studio",
       bio1: "A Kronica é um estúdio independente de branding e design.",
       bio2: "Existimos para estruturar marcas como narrativas em constante evolução. Combinamos criatividade, estratégia e design, movidos pela convicção de que uma marca não é um retrato estático definido no momento do seu lançamento, mas sim um organismo vivo que carrega consigo memória, direção e verdade a cada novo capítulo.",
-      bio3: "Marcas ao longo do tempo: esse é o nosso ofício. Projetamos as bases estratégicas, verbais e visuais que conferem solidez a negócios em movimento. Criamos sistemas vivos que acompanham a maturidade da empresa, permitindo que ela se expanda, lance novos produtos e atravesse novas fases sem perder a sua própria coerência.",
+      bio3: "Marcas no tempo: esse é o nosso ofício. Projetamos as bases estratégicas, verbais e visuais que conferem solidez a negócios em movimento. Criamos sistemas vivos que acompanham a maturidade da empresa, permitindo que ela se expanda, lance novos produtos e atravesse novas fases sem perder a sua própria coerência.",
       bio4: "Trabalhamos dessa forma porque acreditamos firmemente que uma marca é o alicerce de negócios duradouros. Para nós, cada ano de história deve fortalecer uma marca, jamais enfraquecê-la. Nosso trabalho existe para que o tempo se torne o maior aliado daqueles que constroem algo feito para durar.",
       ceoFounder: "Fundador", approach: "Abordagem",
       strategy: "Estratégia", strategyDesc: "Diagnóstico aprofundado de contexto, mercado e posicionamento",
